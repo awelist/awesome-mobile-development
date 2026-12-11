@@ -116,6 +116,7 @@ Tools for building, testing, and releasing mobile apps.
 - [GitHub Actions](https://github.com/features/actions) — Workflow automation platform.
 - [App Store Connect](https://appstoreconnect.apple.com/) — Distribution platform for iOS apps.
 - [Google Play Console](https://play.google.com/console/about/) — Distribution platform for Android apps.
+- [App Review Checker](https://app-review-checker.com/) — Web tool that statically checks .ipa, .apk and .aab builds against App Store and Google Play requirements before submission.
 
 ## Performance & Debugging
 
